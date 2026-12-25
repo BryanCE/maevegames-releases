@@ -2,6 +2,8 @@
 
 ## 0.0.12
 
+**Maeve's Games now comes as an installer.** If you have 0.0.11 or older, download the installer from the [latest release](https://github.com/BryanCE/maevegames-releases/releases/latest) and run it once. Players, stars and trophies carry over. From then on the game updates itself with the installer.
+
 ### Picnic
 
 - Each apple she gives now counts aloud how many that friend has, "One", "Two", "Three", instead of saying the friend's name every time. Taking one back says the new number.
@@ -19,7 +21,7 @@
 ### Updating
 
 - **Help, Check for updates** now downloads the installer, checks the download and runs it. On Windows the update goes in when the game closes. Linux asks for your password.
-- If you play from the zip or the tarball, update inside the game as usual. The game then offers to install itself properly. Players, stars and trophies carry over.
+- If you played from the zip or the tarball, you can delete that copy once the installer has run.
 
 ### Uninstalling
 

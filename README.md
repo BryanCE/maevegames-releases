@@ -41,7 +41,7 @@ Put the version you downloaded in place of `<version>`. The game is then in the 
 
 In the game, choose **Help > Check for updates**. It downloads the new installer and runs it. On Windows the update goes in when the game closes. Linux asks for your password. Players, stars and trophies are kept.
 
-**Version 0.0.11 or older:** update inside the game as usual. The new version then offers to install itself properly, and your progress carries over. You can delete the old copy afterwards. The zip and tarball on each release are only there so these versions can update themselves.
+**Version 0.0.11 or older:** Maeve's Games now comes as an installer, so download it from the latest release and run it once. Players, stars and trophies carry over. If you played from the zip or the tarball, you can delete that copy afterwards. The zip and tarball on each release are only there so these versions can still update themselves.
 
 ## Uninstall
 
