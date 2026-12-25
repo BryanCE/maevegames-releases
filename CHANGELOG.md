@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.0.11
+
+### Picnic
+
+- **Picnic** is a new game in Math, for sharing and dividing. Friends sit in a meadow with empty plates, and her own character walks about with a basket of apples.
+- She touches a friend, her character walks over and gives them an apple. Touching an apple on a plate takes it back, and touching the grass goes for a walk.
+- When the basket is empty she touches the green check. If everyone has the same, there is a party. If not, each friend's apples are counted aloud and she puts it right.
+- It starts with two friends and a few apples, and grows to five friends and twenty apples.
+- Picnic is a new last stop on the numbers road. Every stop already finished stays finished.
+- George, Hannah and Adrian speak it too; their packs update by themselves.
+
+### Windows
+
+- Windows has an installer, `maevegames-setup.exe`. It needs no admin password, and puts the game in the Start menu and, if you like, on the desktop. It keeps the same stars and trophies as the zip, which still works.
+
 ## 0.0.10
 
 ### Writing
