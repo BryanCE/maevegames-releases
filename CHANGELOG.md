@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.0.12
+
+### Picnic
+
+- Each apple she gives now counts aloud how many that friend has, "One", "Two", "Three", instead of saying the friend's name every time. Taking one back says the new number.
+- Every voice already has the numbers, so there are no new recordings to download.
+
+### Voices
+
+- **Settings, Voices** has a **Hear** button for every voice, so you can listen to one before you download it.
+
+### Installing
+
+- The Windows installer has options: just you or everyone on the computer, which folder, and which shortcuts. Run it again to update or repair the game, change its shortcuts or uninstall it.
+- Linux has an installer too, a `.deb` for Linux Mint 21, Ubuntu 22.04, Debian 12 and newer. It puts the game in the applications menu.
+
+### Updating
+
+- **Help, Check for updates** now downloads the installer, checks the download and runs it. On Windows the update goes in when the game closes. Linux asks for your password.
+- If you play from the zip or the tarball, update inside the game as usual. The game then offers to install itself properly. Players, stars and trophies carry over.
+
+### Uninstalling
+
+- **Help, Uninstall** is new. The game can also be removed from Windows Settings, the Start menu or the Linux software manager.
+- Uninstalling keeps players, stars and trophies. You can choose to delete everything instead. On Linux only the game's own Help, Uninstall can do that.
+
 ## 0.0.11
 
 ### Picnic
