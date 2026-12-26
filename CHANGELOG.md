@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.0.13
+
+**The map is now the way to play.** After "Who's playing?" she picks the Math road, the Reading road or free play. Each road goes through its book in order, and each lesson is a little harder than the last.
+
+### The map
+
+- A road has a page for each chapter, each under its own sky. Her own picture stands on the next stop and hops along when she finishes one.
+- A stop is one lesson: two to four short games, played one after another, that practice only what the lesson teaches. One stop might be counting three to five balls, then naming how many birds.
+- Stars down the left side show how far along each game is. A round right first time fills a whole star, and a round she needed help with fills half. When the stars are full the next game starts by itself.
+- Finishing a stop opens the next one, and some stops give a medal. Finishing a chapter brings fireworks and turns the page. She can go back and play any finished stop again.
+- **Math** follows Ray's New Primary Arithmetic: counting to 10, one more and one away, counting to 20, adding, taking away, times, dividing and sharing, then everything mixed. Counting on to 100 sits beside the later chapters and never holds her back.
+- **Reading** follows McGuffey's Eclectic Primer. New letters come just before the first words that need them, and she finds them and writes them. Then each Primer lesson has its words to learn, some to spell and some to write. Every fifth lesson is a review.
+
+### Free play
+
+- Every game is still there to play any time, behind the free play tile. Writing and its own road are there too.
+
+### Players
+
+- Stars, trophies and levels carry over. Lessons she had already learned on the old map stay finished.
+- **Start levels over** in Settings starts the new lessons over too.
+
+### Reading
+
+- The reading games no longer sound out "roll", "walk", "wants" and "lambs" letter by letter, since they aren't said the way they're spelled.
+
 ## 0.0.12
 
 **Maeve's Games now comes as an installer.** If you have 0.0.11 or older, download the installer from the [latest release](https://github.com/BryanCE/maevegames-releases/releases/latest) and run it once. Players, stars and trophies carry over. From then on the game updates itself with the installer.
